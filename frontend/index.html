@@ -1,0 +1,32 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>100B Jobs - Hiring Dashboard</title> 
+    <link rel="stylesheet" href="styles.css"> 
+</head> 
+<body> 
+    <header> 
+        <h1>Hiring Dashboard</h1> 
+        <p>Find the best candidates for our $100M startup!</p> 
+    </header> 
+ 
+    <main> 
+        <div class="controls"> 
+            <input type="text" id="skill-filter" placeholder="Filter by skill (e.g., react, python)..."> 
+            <select id="sort-by"> 
+                <option value="default">Sort by...</option> 
+                <option value="exp_desc">Experience (High to Low)</option> 
+                <option value="exp_asc">Experience (Low to High)</option> 
+                <option value="name_asc">Name (A-Z)</option> 
+            </select> 
+        </div> 
+ 
+        <div id="candidate-list" class="candidate-grid"> 
+            </div> 
+    </main> 
+ 
+    <script src="app.js"></script> 
+</body> 
+</html> 

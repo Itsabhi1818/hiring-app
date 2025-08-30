@@ -1,0 +1,75 @@
+[
+    {
+        "id": 1,
+        "name": "Alice Johnson",
+        "email": "alice.j@example.com",
+        "linkedin": "https://www.linkedin.com/in/alicej",
+        "experience_years": 8,
+        "skills": ["JavaScript", "React", "Node.js","AWS","SQL"],
+        "role": "Full-Stack Engineer"
+    },
+    {
+        "id": 2,
+        "name": "Bob Smith",
+        "email": "bob.smith@example.com",
+        "linkedin": "https://www.linkedin.com/in/bobsmith",
+        "experience_years": 2,
+        "skills": ["Python", "Django", "PostgreSQL"],
+        "role": "Backend Engineer"
+    },
+    {
+        "id": 3,
+        "name": "Charlie Brown",
+        "email": "charlie@example.com",
+        "linkedin": "https://www.linkedin.com/in/bobsmith",
+        "experience_years": 12,
+        "skills": ["Java", "Spring", "Kubernates","Microservices"],
+        "role": "Senior Backend Engineer"
+
+    },
+     { 
+        "id": 4, 
+        "name": "Diana Prince", 
+        "email": "diana.p@example.com", 
+        "linkedin": "https://linkedin.com/in/dianaprince", 
+        "experience_years": 5, 
+        "skills": "HTML, CSS, JavaScript, Figma, UX Research", 
+        "role": "Frontend Engineer / UI-UX" 
+    }, 
+    { 
+        "id": 5, 
+        "name": "Ethan Hunt", 
+        "email": "ethan.h@example.com", 
+        "linkedin": "https://linkedin.com/in/ethanhunt", 
+        "experience_years": 1, 
+        "skills": ["React", "TypeScript", "Next.js"], 
+        "role": "Junior Frontend Engineer" 
+    }, 
+    { 
+        "id": 6, 
+        "name": "Fiona Glenanne", 
+        "email": "fiona.g@example.com", 
+        "linkedin": "https://linkedin.com/in/fionag", 
+        "experience_years": 6, 
+        "skills": ["Go", "gRPC", "Docker", "Prometheus"], 
+        "role": "Backend Engineer" 
+    }, 
+    { 
+        "id": 7, 
+        "name": "George Costanza", 
+        "email": "george.c@example.com", 
+        "linkedin": "https://linkedin.com/in/georgec", 
+        "experience_years": "15", 
+        "skills": ["System Design", "Architecture", "Python", "Team Lead"], 
+        "role": "Principal Engineer" 
+    }, 
+    { 
+        "id": 8, 
+        "name": "Hannah Montana", 
+        "email": "hannah.m@example.com", 
+        "linkedin": "https://linkedin.com/in/hannahm", 
+        "experience_years": 3,
+        "skills": ["JavaScript", "Vue.js", "CSS Animations"],
+        "role": "Frontend Engineer"
+    }
+]
